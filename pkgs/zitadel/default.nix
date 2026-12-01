@@ -18,7 +18,7 @@
 }:
 
 let
-  version = "4.20.6";
+  version = "4.21.0";
 
   zitadelRepo = zitadelSrc;
 
@@ -27,7 +27,7 @@ let
     "${lib.substring 0 4 d}-${lib.substring 4 2 d}-${lib.substring 6 2 d}"
     + "T${lib.substring 8 2 d}:${lib.substring 10 2 d}:${lib.substring 12 2 d}Z";
 
-  goModulesHash = "sha256-IZM5DS7SbEgwPinkb/GA0aU9IqnLmPpP6C0Bp4Nh5Vc="; # @hash:goModules
+  goModulesHash = "sha256-I06cv6p8YkEiYEAVUS+Ad6LBL7YQNiHsbg3DwDNY5vY="; # @hash:goModules
 
   buildZitadelProtocGen =
     name:
@@ -101,7 +101,7 @@ let
       protoc-gen-zitadel
     ];
     outputPath = ".artifacts";
-    hash = "sha256-bHXPb/Z/YXLh58fPVfSbq2h0Ts+7HqbnmHHC6kJtjJM="; # @hash:protobufGenerated
+    hash = "sha256-pz6J1X/E/B618A9fvdkrd4Jt6GtGAjLSSvlrENXuC6I="; # @hash:protobufGenerated
   };
 in
 buildGoModule (finalAttrs: {
