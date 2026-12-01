@@ -25,16 +25,16 @@
     "zitadel-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1795593054,
-        "narHash": "sha256-riS8hwa+jvUzgFJb5pWd+4UA4e92z/Fee9W61NUo6iU=",
+        "lastModified": 1796115050,
+        "narHash": "sha256-T93AwE2oxd/5i2CpYB29ubPSTpnbShVRqBHc7rlFdEU=",
         "owner": "zitadel",
         "repo": "zitadel",
-        "rev": "602e546331ac4e88a5958e5c78c8bc263c39ce61",
+        "rev": "09bc53d6b7ff8008fa412aa785abde111fe775dd",
         "type": "github"
       },
       "original": {
         "owner": "zitadel",
-        "ref": "v4.20.6",
+        "ref": "v4.21.0",
         "repo": "zitadel",
         "type": "github"
       }
