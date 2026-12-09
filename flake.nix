@@ -5,7 +5,7 @@
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
 
     zitadel-src = {
-      url = "github:zitadel/zitadel/v4.21.0";
+      url = "github:zitadel/zitadel/v4.22.0";
       flake = false;
     };
   };
