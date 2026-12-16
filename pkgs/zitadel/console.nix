@@ -54,7 +54,7 @@ let
       substituteInPlace console/buf.gen.yaml \
         --replace-fail "plugin: js" "plugin: buf.build/protocolbuffers/js:v4.0.2"
     '';
-    hash = "sha256-wwpNwzKmVCMYzC0XmFq1Y5T0WOt80XjQXn9CpkD0F/M="; # @hash:consoleProtobuf
+    hash = "sha256-PzkBfkbjLa3nmG1CxYkzY/M+fb7GeWbEoZwswbU5QW4="; # @hash:consoleProtobuf
   };
 
   client = stdenv.mkDerivation (finalAttrs: {
@@ -67,7 +67,7 @@ let
       inherit (finalAttrs) pname version src;
       pnpm = pnpm_10;
       fetcherVersion = 3;
-      hash = "sha256-9u/HfjWJscLY/umssI5QTVKbeK+2qmN69FhmYNg64s0="; # @hash:clientPnpmDeps
+      hash = "sha256-NxVaYVcy5Zu739XmLWutMeomahSQeK/+B5Vg4PkVMs8="; # @hash:clientPnpmDeps
     };
 
     pnpmWorkspaces = [
@@ -136,7 +136,7 @@ let
 
     outputHashMode = "recursive";
     outputHashAlgo = "sha256";
-    outputHash = "sha256-hwBSrhh6yQRjhabr1uhHcAzXXzZDF23J00juhFw/848="; # @hash:protoProtobuf
+    outputHash = "sha256-Ucud9Q/FKxxZ1gcxXr/bzR5GInHNIgn+ZwJCKWOhCto="; # @hash:protoProtobuf
   };
 in
 stdenv.mkDerivation (finalAttrs: {
@@ -149,7 +149,7 @@ stdenv.mkDerivation (finalAttrs: {
     inherit (finalAttrs) pname version src;
     pnpm = pnpm_10;
     fetcherVersion = 3;
-    hash = "sha256-9u/HfjWJscLY/umssI5QTVKbeK+2qmN69FhmYNg64s0="; # @hash:consolePnpmDeps
+    hash = "sha256-NxVaYVcy5Zu739XmLWutMeomahSQeK/+B5Vg4PkVMs8="; # @hash:consolePnpmDeps
   };
 
   pnpmWorkspaces = [
