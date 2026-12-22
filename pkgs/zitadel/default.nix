@@ -18,7 +18,7 @@
 }:
 
 let
-  version = "4.22.1";
+  version = "4.23.1";
 
   zitadelRepo = zitadelSrc;
 
@@ -101,7 +101,7 @@ let
       protoc-gen-zitadel
     ];
     outputPath = ".artifacts";
-    hash = "sha256-bGbrCtgpygXpsVIsAMwaXGiFBJUD60jDOfNs2x0JBEQ="; # @hash:protobufGenerated
+    hash = "sha256-F1GtA05ATWdWwr21z9bc3NNPxy9RNjSEN2adjlfXO7E="; # @hash:protobufGenerated
   };
 in
 buildGoModule (finalAttrs: {

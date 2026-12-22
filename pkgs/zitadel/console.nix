@@ -54,7 +54,7 @@ let
       substituteInPlace console/buf.gen.yaml \
         --replace-fail "plugin: js" "plugin: buf.build/protocolbuffers/js:v4.0.2"
     '';
-    hash = "sha256-PzkBfkbjLa3nmG1CxYkzY/M+fb7GeWbEoZwswbU5QW4="; # @hash:consoleProtobuf
+    hash = "sha256-sQehELYk2yBsoKqK78FtQAjcKxCKF9D2ydpZnPacHP0="; # @hash:consoleProtobuf
   };
 
   client = stdenv.mkDerivation (finalAttrs: {
@@ -136,7 +136,7 @@ let
 
     outputHashMode = "recursive";
     outputHashAlgo = "sha256";
-    outputHash = "sha256-Ucud9Q/FKxxZ1gcxXr/bzR5GInHNIgn+ZwJCKWOhCto="; # @hash:protoProtobuf
+    outputHash = "sha256-0BQznIJL8j1tBCEKRzDfgWHRr5J8DCddfUnSGdFKF/U="; # @hash:protoProtobuf
   };
 in
 stdenv.mkDerivation (finalAttrs: {
